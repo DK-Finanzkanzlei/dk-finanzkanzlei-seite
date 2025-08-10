@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>DK Finanzkanzlei – Finanzberatung, die zu dir passt</title>
+  <meta name="description" content="Individuelle Finanzberatung für Vorsorge, Versicherungen, Immobilien & Investments. Kostenloses Erstgespräch buchen.">
+  <link rel="stylesheet" href="styles.css"/>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="Startseite">
+      <span class="dot" aria-hidden="true"></span>
+      <span>DK&nbsp;Finanzkanzlei</span>
+    </a>
+    <nav class="menu" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#about">Über uns</a>
+      <a href="#stimmen">Kundenstimmen</a>
+      <a class="btn btn-outline" href="impressum.html">Impressum</a>
+      <a class="btn btn-primary" href="https://calendly.com/jagiella-dk/kostenloses-beratungsgespraech-zoom" target="_blank" rel="noopener">Termin vereinbaren</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="kicker">Finanzberatung mit System</p>
+        <h1>Deine finanzielle Zukunft in kompetenten Händen</h1>
+        <p class="lead">Klar, unabhängig, verständlich: von Versicherungen über Vorsorge bis Immobilien – wir begleiten dich Schritt für Schritt.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://calendly.com/jagiella-dk/kostenloses-beratungsgespraech-zoom" target="_blank" rel="noopener">Kostenloses Erstgespräch</a>
+          <a class="btn btn-outline" href="#leistungen">Unsere Leistungen</a>
+        </div>
+      </div>
+      <figure class="figure">
+        <img src="assets/placeholder-hero.svg" alt="Beratungsszene – natürliches Foto einfügen" class="resp placeholder">
+        <figcaption>Platzhalter – bitte durch eigenes Foto ersetzen.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="leistungen" class="section">
+    <div class="container">
+      <p class="kicker">Leistungen</p>
+      <h2>Was wir für dich tun</h2>
+      <div class="cards">
+        <article class="card"><h3>Versicherungen</h3><p>Absicherung, die zu deinem Leben passt – transparent und unabhängig.</p></article>
+        <article class="card"><h3>Vorsorge & Investment</h3><p>Private & betriebliche Altersvorsorge, ETFs & Fonds – effizient und strukturiert.</p></article>
+        <article class="card"><h3>Immobilien</h3><p>Kaufberatung & Finanzierung – sicher in die eigenen vier Wände.</p></article>
+        <article class="card"><h3>Energie</h3><p>Moderne Energielösungen, die Kosten senken und Werte erhalten.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-row">
+    <div>© <span id="year"></span> DK Finanzkanzlei</div>
+    <div class="foot-links">
+      <a href="impressum.html">Impressum</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
